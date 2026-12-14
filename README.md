@@ -9,7 +9,7 @@ In case your service does not make use of [runsd](https://github.com/ahmetb/runs
 ## Install
 
 ```
-go get github.com/dentech-floss/metadata@v0.1.0
+go get github.com/dentech-floss/metadata@v0.1.3
 ```
 
 ## Usage
